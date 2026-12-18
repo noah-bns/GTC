@@ -22,7 +22,7 @@ COLORS = {
 }
 FONT = "Helvetica, Arial, sans-serif"
 LINE = "#5F5E5A"
-OUTDIR = "diagrams"
+OUTDIR = "Notebooks/diagrams/PypeIt_Workflow_Explained"
 
 
 class Box:
@@ -209,9 +209,9 @@ def d_per_detector():
 def d_steps():
     c = Canvas()
     cal = c.box(40, 30, 600, "Calibrations", "Bias, dark, flat, arc, slits, tilts, wavelength", "purple", minh=52)
-    p = c.box(40, 120, 176, "1. process", "Clean the raw image", "plain", minh=60)
-    f = c.box(252, 120, 176, "2. findobj", "Find objects + sky", "plain", minh=60)
-    x = c.box(464, 120, 176, "3. extract", "Pull 1D spectra", "plain", minh=60)
+    p = c.box(40, 120, 176, "1. Basic Process", "Clean the raw image", "plain", minh=60)
+    f = c.box(252, 120, 176, "2. Find Object", "Trace objects + Global sky substraction", "plain", minh=60)
+    x = c.box(464, 120, 176, "3. Extract", "Local sky substraction + Pull 1D spectra", "plain", minh=60)
     c.arrow([(p.cx, cal.bottom), (p.cx, p.y - 2)])
     c.arrow([(p.right, p.cy), (f.x - 2, f.cy)])
     c.arrow([(f.right, f.cy), (x.x - 2, x.cy)])
